@@ -38,11 +38,14 @@ Projenin ilk aşamasında sistemi Wi-Fi ve MQTT (HiveMQ) üzerinden bilgisayarda
 
 ---
 
-## 📸 Proje Görselleri
-
-| Donanım Kurulumu (ESP32-S3 & OLED) | Telefon Arayüzü (iPhone Bluefy) | OLED Ekran Analiz Çıktısı |
-| :---: | :---: | :---: |
-| ![Donanım Kurulumu](images/donanim.jpg) | ![Telefon Arayüzü](images/telefon_arayuz.jpg) | ![OLED Çıktısı](images/oled_sonuc.jpg) |
+<img width="946" height="2048" alt="WhatsApp Image 2026-12-11 at 19 03 34 (3)" src="https://github.com/user-attachments/assets/f89d6719-7be8-4e63-9775-9320e803da05" />
+<img width="768" height="1024" alt="WhatsApp Image 2026-12-11 at 19 03 34 (2)" src="https://github.com/user-attachments/assets/9709c8e7-efef-4eee-bcea-95f33835c266" />
+<img width="946" height="2048" alt="WhatsApp Image 2026-12-11 at 19 03 34 (1)" src="https://github.com/user-attachments/assets/180f47ef-f7b1-41c9-a86a-460af9711381" />
+<img width="768" height="1024" alt="WhatsApp Image 2026-12-11 at 19 03 34" src="https://github.com/user-attachments/assets/82807f13-65fc-42c5-8c5b-76f0c16831da" />
+<img width="946" height="2048" alt="WhatsApp Image 2026-12-11 at 19 03 33 (2)" src="https://github.com/user-attachments/assets/19aea370-dc66-4d65-a913-2d8255143d16" />
+<img width="768" height="1024" alt="WhatsApp Image 2026-12-11 at 19 03 33 (1)" src="https://github.com/user-attachments/assets/b6e4951c-6782-48ea-a562-80a25ae6408b" />
+<img width="946" height="2048" alt="WhatsApp Image 2026-12-11 at 19 03 33" src="https://github.com/user-attachments/assets/c5b7362c-112f-4f0c-8564-ad36b756e9a9" />
+<img width="5120" height="3840" alt="WhatsApp Image 2026-12-11 at 19 03 38" src="https://github.com/user-attachments/assets/6e58896c-b300-464b-9702-88b643ab409c" />
 
 ---
 
