@@ -1,3 +1,12 @@
+<img width="1024" height="768" alt="WhatsApp Image 2026-12-11 at 19 03 34 (4)" src="https://github.com/user-attachments/assets/42ebc3b2-7db3-408b-8b2c-bc8fb952b6c8" />
+<img width="946" height="2048" alt="WhatsApp Image 2026-12-11 at 19 03 34 (3)" src="https://github.com/user-attachments/assets/b25ca549-8d71-4c2d-9a0f-46c31752b69b" />
+<img width="768" height="1024" alt="WhatsApp Image 2026-12-11 at 19 03 34 (2)" src="https://github.com/user-attachments/assets/bfeae337-31db-4bfa-a8a9-7db8fc6769ea" />
+<img width="946" height="2048" alt="WhatsApp Image 2026-12-11 at 19 03 34 (1)" src="https://github.com/user-attachments/assets/09100ee1-2c0b-4152-b766-506f42dc8228" />
+<img width="946" height="2048" alt="WhatsApp Image 2026-12-11 at 19 03 33" src="https://github.com/user-attachments/assets/7f8dbfe4-9009-4405-a884-e80f88eae857" />
+<img width="946" height="2048" alt="WhatsApp Image 2026-12-11 at 19 03 33 (2)" src="https://github.com/user-attachments/assets/d28337e5-960b-40c0-92d6-dd4ea9d6cf0c" />
+<img width="768" height="1024" alt="WhatsApp Image 2026-12-11 at 19 03 33 (1)" src="https://github.com/user-attachments/assets/b7dd7c74-45cc-4974-8b60-b82b837b1521" />
+<img width="1024" height="768" alt="WhatsApp Image 2026-12-11 at 19 03 32" src="https://github.com/user-attachments/assets/75da2c53-2e81-462e-90f0-2c0b5dd02e31" />
+<img width="768" height="1024" alt="WhatsApp Image 2026-12-11 at 19 03 34" src="https://github.com/user-attachments/assets/be6f5061-436d-441b-b256-7af99a853e91" />
 # AI-DERMOTOLOJ--ESP32-V2-G-NCELLENM-
 Eski projemi güncelledim telefondan veri yükleyebiliyoruz artık daha tutarlı çalışıyor 
 
